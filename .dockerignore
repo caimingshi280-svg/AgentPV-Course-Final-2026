@@ -1,0 +1,15 @@
+.git
+.venv
+.env
+.pytest_cache
+.ruff_cache
+**/__pycache__
+data
+docs
+reports
+bench
+reproduced
+quantization/artifacts
+rag/knowledge_base/chroma_db
+*.docx
+*.pdf

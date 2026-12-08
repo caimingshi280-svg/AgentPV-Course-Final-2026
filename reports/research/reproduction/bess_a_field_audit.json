@@ -1,0 +1,204 @@
+{
+  "source": "https://zenodo.org/records/24241343/files/BESS-A.zip?download=1",
+  "members": [
+    {
+      "member": "BESS-A/SBAU/2023-12-02/SBAU-Summary-2023-12-02.csv",
+      "data_rows": 17304,
+      "columns": [
+        "UpdateTime",
+        "Status",
+        "SumVoltage",
+        "Current",
+        "SOC",
+        "SOH",
+        "HighestVolt",
+        "HighestVoltSBCUNo",
+        "HighestVoltSBMUNo",
+        "HighestVoltNo",
+        "LowestVolt",
+        "LowestVoltSBCUNo",
+        "LowestVoltSBMUNo",
+        "LowestVoltNo",
+        "MaxVoltDiff",
+        "MaxVoltDiffSBCUNo",
+        "HighestTemp",
+        "HighestTempSBCUNo",
+        "HighestTempSBMUNo",
+        "HighestTempNo",
+        "LowestTemp",
+        "LowestTempSBCUNo",
+        "LowestTempSBMUNo",
+        "LowestTempNo",
+        "MaxTemperDiff",
+        "MaxTemperDiffSBCUNo",
+        "HighestTermVolt",
+        "HighestTermVoltNo",
+        "LowestTermVolt",
+        "LowestTermVoltNo",
+        "HighestSOC",
+        "HighestSOCSBCUNo",
+        "LowestSOC",
+        "LowestSOCSBCUNo",
+        "MaxDiffSOC",
+        "LowestPosInsulation",
+        "LowestPosInsulationNo",
+        "LowestNegInsulation",
+        "LowestNegInsulationNo",
+        "CurrentChargingEnergy",
+        "TotalChargingEnergy",
+        "CurrentDischargingEnergy",
+        "TotalDischargingEnergy",
+        "ReChargingEnergy",
+        "ReDischargingEnergy",
+        "RequestChargeCurrent",
+        "RequestDischargeCurrent",
+        "Level1AlarmL",
+        "Level2AlarmL",
+        "Level3AlarmL",
+        "Level1AlarmH",
+        "Level2AlarmH",
+        "Level3AlarmH",
+        "MaintainAlarm1",
+        "MaintainAlarm2",
+        "ChDischargeStatus",
+        "SBCURunningStatus",
+        "ChargeFullStatus",
+        "DischargeEmptyStatus",
+        "PosRelayStatus",
+        "NegRelayStatus",
+        "PreRelayStatus",
+        "QFRelayStatus",
+        "KFRelayStatus",
+        "DryStatus",
+        "ChargeRelayStatus",
+        "DischargeRelayStatus",
+        "FaultFlag",
+        ""
+      ],
+      "observed_alarm_values": {
+        "Level1AlarmL": [
+          "0x0",
+          "0x10"
+        ],
+        "Level2AlarmL": [
+          "0x0",
+          "0x10"
+        ],
+        "Level3AlarmL": [
+          "0x0"
+        ],
+        "Level1AlarmH": [
+          "0x0"
+        ],
+        "Level2AlarmH": [
+          "0x0"
+        ],
+        "Level3AlarmH": [
+          "0x0"
+        ],
+        "MaintainAlarm1": [
+          "0x0"
+        ],
+        "MaintainAlarm2": [
+          "0x0"
+        ],
+        "FaultFlag": [
+          "OFF"
+        ]
+      }
+    },
+    {
+      "member": "BESS-A/SBCU1/2023-12-02/SBCU-Summary-2023-12-02.csv",
+      "data_rows": 17304,
+      "columns": [
+        "UpdateTime",
+        "Status",
+        "SumVoltage",
+        "SampleVoltage",
+        "Current",
+        "SOC",
+        "SOH",
+        "HighestVolt",
+        "HighestVoltSBMUNo",
+        "HighestVoltNo",
+        "LowestVolt",
+        "LowestVoltSBMUNo",
+        "LowestVoltNo",
+        "MaxDiffVolt",
+        "AverageVolt",
+        "HighestTemp",
+        "HighestTempSBMUNo",
+        "HighestTempNo",
+        "LowestTemp",
+        "LowestTempSBMUNo",
+        "LowestTempNo",
+        "MaxDiffTemp",
+        "AverageTemp",
+        "HighBoxTemper1",
+        "HighBoxTemper2",
+        "PreChargeVoltage",
+        "RequestChargeCurrent",
+        "RequestDischargeCurrent",
+        "PosInsulation",
+        "NegInsulation",
+        "ChDisChargeCount",
+        "CurrentChargingEnergy",
+        "TotalChargingEnergy",
+        "CurrentDischargingEnergy",
+        "TotalDischargingEnergy",
+        "ReChargingEnergy",
+        "ReDischargingEnergy",
+        "Level1Alarm",
+        "Level2Alarm",
+        "Level1AlarmH",
+        "Level2AlarmH",
+        "Level3AlarmH",
+        "InterfaceAlarm",
+        "MaintainAlarm1",
+        "MaintainAlarm2",
+        "SbmuTimeoutID",
+        "RTN_KN_Status",
+        "RTP_KM_Status",
+        "FPARA_Status",
+        "ChargeFinishStatus",
+        "DischargeFinishStatus",
+        "InsulationDetected",
+        "VoltageDetected",
+        "PosRelayStatus",
+        "NegRelayStatus",
+        "PreRelayStatus",
+        "QFRelayStatus",
+        "KFRelayStatus",
+        "ChargeRelayStatus",
+        "DischargeRelayStatus",
+        "DryStatus"
+      ],
+      "observed_alarm_values": {
+        "Level1Alarm": [
+          "0x0"
+        ],
+        "Level2Alarm": [
+          "0x0"
+        ],
+        "Level1AlarmH": [
+          "0x0"
+        ],
+        "Level2AlarmH": [
+          "0x0"
+        ],
+        "Level3AlarmH": [
+          "0x0"
+        ],
+        "InterfaceAlarm": [
+          "0x0"
+        ],
+        "MaintainAlarm1": [
+          "0x0"
+        ],
+        "MaintainAlarm2": [
+          "0x0"
+        ]
+      }
+    }
+  ]
+}

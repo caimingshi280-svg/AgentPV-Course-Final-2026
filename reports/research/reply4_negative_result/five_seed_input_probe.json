@@ -1,0 +1,527 @@
+[
+  {
+    "seed": 42,
+    "channel_permutation": {
+      "seed": 42,
+      "n_nt_windows": 1436,
+      "base_mean_margin": 0.10348744690418243,
+      "margin_drop_by_channel": {
+        "V_term": 0.05047279428690672,
+        "I": 0.030232651531696318,
+        "SOC": 0.04538632398471236,
+        "T": 0.08735762005671859,
+        "R_est": 0.03691325932741165,
+        "sigma_V": 0.0005806878209114075,
+        "N_cycle": 0.048662705719470976,
+        "SoH": 0.05431540980935097
+      },
+      "sensitive_mean_drop": 0.034298920235596594,
+      "standard_mean_drop": 0.05418144289869815,
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "standard": [
+        "V_term",
+        "I",
+        "T",
+        "N_cycle"
+      ],
+      "note": "Positive drop \u21d2 permuting the channel reduces Normal-vs-Thermal logit margin (channel is useful for that pair)."
+    },
+    "input_quantization": {
+      "seed": 42,
+      "n_test": 3434,
+      "feature_names": [
+        "V_term",
+        "I",
+        "SOC",
+        "T",
+        "R_est",
+        "sigma_V",
+        "N_cycle",
+        "SoH"
+      ],
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "unique_codes_static": {
+        "V_term": 3,
+        "I": 2,
+        "SOC": 1,
+        "T": 3,
+        "R_est": 43,
+        "sigma_V": 2,
+        "N_cycle": 1,
+        "SoH": 2
+      },
+      "unique_codes_hybrid": {
+        "V_term": 181,
+        "I": 176,
+        "SOC": 247,
+        "T": 210,
+        "R_est": 110,
+        "sigma_V": 155,
+        "N_cycle": 121,
+        "SoH": 255
+      },
+      "pred_agreement": 0.34333139196272566,
+      "acc_fp32_no_input_quant": 0.7941176470588235,
+      "acc_static_input": 0.31217239370995925,
+      "acc_hybrid_input": 0.7766453115899825,
+      "mean_logit_l2": 13.657548904418945,
+      "median_logit_l2": 13.119805335998535,
+      "sensitive_code_diff_rate": 1.0,
+      "among_code_diff": {
+        "n": 3434,
+        "class_unchanged": 1179,
+        "class_changed": 2255,
+        "class_unchanged_rate": 0.34333139196272566
+      },
+      "flips": {
+        "n": 2255,
+        "help": 1839,
+        "hurt": 244,
+        "both_wrong": 172,
+        "net_correct_delta": 1595
+      },
+      "sensitive_codes_identical_windows": 0,
+      "normal_thermal_subset": {
+        "n": 1436,
+        "sensitive_code_diff_rate": 1.0,
+        "pred_agreement": 0.5898328690807799,
+        "among_code_diff_class_unchanged_rate": 0.5898328690807799,
+        "acc_static_input": 0.520891364902507,
+        "acc_hybrid_input": 0.564066852367688,
+        "flip_help": 303,
+        "flip_hurt": 241
+      },
+      "macro_note": "FP32 CNN weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid)."
+    }
+  },
+  {
+    "seed": 43,
+    "channel_permutation": {
+      "seed": 43,
+      "n_nt_windows": 1436,
+      "base_mean_margin": 0.20204515755176544,
+      "margin_drop_by_channel": {
+        "V_term": 0.36471443474292753,
+        "I": 0.15769613366574048,
+        "SOC": 0.15046024098992347,
+        "T": 0.20450900431605987,
+        "R_est": 0.060916435718536374,
+        "sigma_V": 0.004005667567253113,
+        "N_cycle": 0.10770307779312134,
+        "SoH": 0.08536018282175065
+      },
+      "sensitive_mean_drop": 0.07518563177436591,
+      "standard_mean_drop": 0.2086556626294623,
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "standard": [
+        "V_term",
+        "I",
+        "T",
+        "N_cycle"
+      ],
+      "note": "Positive drop \u21d2 permuting the channel reduces Normal-vs-Thermal logit margin (channel is useful for that pair)."
+    },
+    "input_quantization": {
+      "seed": 43,
+      "n_test": 3434,
+      "feature_names": [
+        "V_term",
+        "I",
+        "SOC",
+        "T",
+        "R_est",
+        "sigma_V",
+        "N_cycle",
+        "SoH"
+      ],
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "unique_codes_static": {
+        "V_term": 3,
+        "I": 2,
+        "SOC": 1,
+        "T": 3,
+        "R_est": 43,
+        "sigma_V": 2,
+        "N_cycle": 1,
+        "SoH": 2
+      },
+      "unique_codes_hybrid": {
+        "V_term": 181,
+        "I": 176,
+        "SOC": 247,
+        "T": 210,
+        "R_est": 110,
+        "sigma_V": 155,
+        "N_cycle": 121,
+        "SoH": 255
+      },
+      "pred_agreement": 0.20180547466511356,
+      "acc_fp32_no_input_quant": 0.8278974956319162,
+      "acc_static_input": 0.1986022131624927,
+      "acc_hybrid_input": 0.8177052999417589,
+      "mean_logit_l2": 13.884860038757324,
+      "median_logit_l2": 14.640857696533203,
+      "sensitive_code_diff_rate": 1.0,
+      "among_code_diff": {
+        "n": 3434,
+        "class_unchanged": 693,
+        "class_changed": 2741,
+        "class_unchanged_rate": 0.20180547466511356
+      },
+      "flips": {
+        "n": 2741,
+        "help": 2127,
+        "hurt": 1,
+        "both_wrong": 613,
+        "net_correct_delta": 2126
+      },
+      "sensitive_codes_identical_windows": 0,
+      "normal_thermal_subset": {
+        "n": 1436,
+        "sensitive_code_diff_rate": 1.0,
+        "pred_agreement": 0.010445682451253482,
+        "among_code_diff_class_unchanged_rate": 0.010445682451253482,
+        "acc_static_input": 0.004874651810584958,
+        "acc_hybrid_input": 0.6643454038997214,
+        "flip_help": 948,
+        "flip_hurt": 1
+      },
+      "macro_note": "FP32 CNN weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid)."
+    }
+  },
+  {
+    "seed": 44,
+    "channel_permutation": {
+      "seed": 44,
+      "n_nt_windows": 1436,
+      "base_mean_margin": 0.33984822034835815,
+      "margin_drop_by_channel": {
+        "V_term": 0.3946268051862717,
+        "I": 0.2034141466021538,
+        "SOC": 0.23047061264514923,
+        "T": 0.3459558849455789,
+        "R_est": 0.06275538206100464,
+        "sigma_V": 0.003850853443145752,
+        "N_cycle": 0.12686383426189424,
+        "SoH": 0.14603864252567292
+      },
+      "sensitive_mean_drop": 0.11077887266874312,
+      "standard_mean_drop": 0.26771516774897464,
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "standard": [
+        "V_term",
+        "I",
+        "T",
+        "N_cycle"
+      ],
+      "note": "Positive drop \u21d2 permuting the channel reduces Normal-vs-Thermal logit margin (channel is useful for that pair)."
+    },
+    "input_quantization": {
+      "seed": 44,
+      "n_test": 3434,
+      "feature_names": [
+        "V_term",
+        "I",
+        "SOC",
+        "T",
+        "R_est",
+        "sigma_V",
+        "N_cycle",
+        "SoH"
+      ],
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "unique_codes_static": {
+        "V_term": 3,
+        "I": 2,
+        "SOC": 1,
+        "T": 3,
+        "R_est": 43,
+        "sigma_V": 2,
+        "N_cycle": 1,
+        "SoH": 2
+      },
+      "unique_codes_hybrid": {
+        "V_term": 181,
+        "I": 176,
+        "SOC": 247,
+        "T": 210,
+        "R_est": 110,
+        "sigma_V": 155,
+        "N_cycle": 121,
+        "SoH": 255
+      },
+      "pred_agreement": 0.19889341875364008,
+      "acc_fp32_no_input_quant": 0.8197437390797904,
+      "acc_static_input": 0.20267909143855561,
+      "acc_hybrid_input": 0.8112987769365172,
+      "mean_logit_l2": 15.736156463623047,
+      "median_logit_l2": 17.458580017089844,
+      "sensitive_code_diff_rate": 1.0,
+      "among_code_diff": {
+        "n": 3434,
+        "class_unchanged": 683,
+        "class_changed": 2751,
+        "class_unchanged_rate": 0.19889341875364008
+      },
+      "flips": {
+        "n": 2751,
+        "help": 2107,
+        "hurt": 17,
+        "both_wrong": 627,
+        "net_correct_delta": 2090
+      },
+      "sensitive_codes_identical_windows": 0,
+      "normal_thermal_subset": {
+        "n": 1436,
+        "sensitive_code_diff_rate": 1.0,
+        "pred_agreement": 0.006963788300835654,
+        "among_code_diff_class_unchanged_rate": 0.006963788300835654,
+        "acc_static_input": 0.016713091922005572,
+        "acc_hybrid_input": 0.6991643454038997,
+        "flip_help": 996,
+        "flip_hurt": 16
+      },
+      "macro_note": "FP32 CNN weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid)."
+    }
+  },
+  {
+    "seed": 45,
+    "channel_permutation": {
+      "seed": 45,
+      "n_nt_windows": 1436,
+      "base_mean_margin": 0.21109162271022797,
+      "margin_drop_by_channel": {
+        "V_term": 0.23104566438123583,
+        "I": 0.13401751071214676,
+        "SOC": 0.0952897883951664,
+        "T": 0.2195876020938158,
+        "R_est": 0.06423602104187012,
+        "sigma_V": 0.00024979710578918455,
+        "N_cycle": 0.05461897552013397,
+        "SoH": 0.0431695282459259
+      },
+      "sensitive_mean_drop": 0.050736283697187905,
+      "standard_mean_drop": 0.15981743817683308,
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "standard": [
+        "V_term",
+        "I",
+        "T",
+        "N_cycle"
+      ],
+      "note": "Positive drop \u21d2 permuting the channel reduces Normal-vs-Thermal logit margin (channel is useful for that pair)."
+    },
+    "input_quantization": {
+      "seed": 45,
+      "n_test": 3434,
+      "feature_names": [
+        "V_term",
+        "I",
+        "SOC",
+        "T",
+        "R_est",
+        "sigma_V",
+        "N_cycle",
+        "SoH"
+      ],
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "unique_codes_static": {
+        "V_term": 3,
+        "I": 2,
+        "SOC": 1,
+        "T": 3,
+        "R_est": 43,
+        "sigma_V": 2,
+        "N_cycle": 1,
+        "SoH": 2
+      },
+      "unique_codes_hybrid": {
+        "V_term": 181,
+        "I": 176,
+        "SOC": 247,
+        "T": 210,
+        "R_est": 110,
+        "sigma_V": 155,
+        "N_cycle": 121,
+        "SoH": 255
+      },
+      "pred_agreement": 0.2565521258008154,
+      "acc_fp32_no_input_quant": 0.8299359347699475,
+      "acc_static_input": 0.2987769365171811,
+      "acc_hybrid_input": 0.8214909726266745,
+      "mean_logit_l2": 13.289382934570312,
+      "median_logit_l2": 12.501524925231934,
+      "sensitive_code_diff_rate": 1.0,
+      "among_code_diff": {
+        "n": 3434,
+        "class_unchanged": 881,
+        "class_changed": 2553,
+        "class_unchanged_rate": 0.2565521258008154
+      },
+      "flips": {
+        "n": 2553,
+        "help": 2107,
+        "hurt": 312,
+        "both_wrong": 134,
+        "net_correct_delta": 1795
+      },
+      "sensitive_codes_identical_windows": 0,
+      "normal_thermal_subset": {
+        "n": 1436,
+        "sensitive_code_diff_rate": 1.0,
+        "pred_agreement": 0.35863509749303624,
+        "among_code_diff_class_unchanged_rate": 0.35863509749303624,
+        "acc_static_input": 0.46935933147632314,
+        "acc_hybrid_input": 0.6678272980501393,
+        "flip_help": 594,
+        "flip_hurt": 309
+      },
+      "macro_note": "FP32 CNN weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid)."
+    }
+  },
+  {
+    "seed": 46,
+    "channel_permutation": {
+      "seed": 46,
+      "n_nt_windows": 1436,
+      "base_mean_margin": 0.7920853495597839,
+      "margin_drop_by_channel": {
+        "V_term": 0.6328061237931252,
+        "I": 0.18102532625198364,
+        "SOC": 0.15362803936004638,
+        "T": 0.8229756684973836,
+        "R_est": 0.11013641357421874,
+        "sigma_V": -0.0012799859046936034,
+        "N_cycle": 0.4221745431423187,
+        "SoH": 0.4297014594078064
+      },
+      "sensitive_mean_drop": 0.1730464816093445,
+      "standard_mean_drop": 0.5147454154212028,
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "standard": [
+        "V_term",
+        "I",
+        "T",
+        "N_cycle"
+      ],
+      "note": "Positive drop \u21d2 permuting the channel reduces Normal-vs-Thermal logit margin (channel is useful for that pair)."
+    },
+    "input_quantization": {
+      "seed": 46,
+      "n_test": 3434,
+      "feature_names": [
+        "V_term",
+        "I",
+        "SOC",
+        "T",
+        "R_est",
+        "sigma_V",
+        "N_cycle",
+        "SoH"
+      ],
+      "sensitive": [
+        "R_est",
+        "SOC",
+        "sigma_V",
+        "SoH"
+      ],
+      "unique_codes_static": {
+        "V_term": 3,
+        "I": 2,
+        "SOC": 1,
+        "T": 3,
+        "R_est": 43,
+        "sigma_V": 2,
+        "N_cycle": 1,
+        "SoH": 2
+      },
+      "unique_codes_hybrid": {
+        "V_term": 181,
+        "I": 176,
+        "SOC": 247,
+        "T": 210,
+        "R_est": 110,
+        "sigma_V": 155,
+        "N_cycle": 121,
+        "SoH": 255
+      },
+      "pred_agreement": 0.20180547466511356,
+      "acc_fp32_no_input_quant": 0.8910891089108911,
+      "acc_static_input": 0.20238788584740827,
+      "acc_hybrid_input": 0.8838089691322073,
+      "mean_logit_l2": 17.737913131713867,
+      "median_logit_l2": 20.00902557373047,
+      "sensitive_code_diff_rate": 1.0,
+      "among_code_diff": {
+        "n": 3434,
+        "class_unchanged": 693,
+        "class_changed": 2741,
+        "class_unchanged_rate": 0.20180547466511356
+      },
+      "flips": {
+        "n": 2741,
+        "help": 2346,
+        "hurt": 6,
+        "both_wrong": 389,
+        "net_correct_delta": 2340
+      },
+      "sensitive_codes_identical_windows": 0,
+      "normal_thermal_subset": {
+        "n": 1436,
+        "sensitive_code_diff_rate": 1.0,
+        "pred_agreement": 0.010445682451253482,
+        "among_code_diff_class_unchanged_rate": 0.010445682451253482,
+        "acc_static_input": 0.010445682451253482,
+        "acc_hybrid_input": 0.807799442896936,
+        "flip_help": 1148,
+        "flip_hurt": 3
+      },
+      "macro_note": "FP32 CNN weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid)."
+    }
+  }
+]

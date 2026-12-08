@@ -1,0 +1,46 @@
+# AgentPV grouped-hybrid INT8 protocol (LOCKED)
+# protocol_id: agentpv-hybrid-v1
+# locked_at: 2026-10-26
+#
+# Locked BEFORE any Phase-2 metric is generated (same rule as Hard).
+# Edit comments only after lock; never the group membership or flags.
+#
+# Why these BESS groups (C1 claim):
+#   Sensitive / narrow-dynamic: R_est, SOC, sigma_V, SoH
+#     — small physical range; after z-score their tails are still
+#       weaker than I / N_cycle, so a *shared* MinMax scale starves them
+#       of INT8 bins.
+#   Standard / wide-dynamic: V_term, I, T, N_cycle
+#     — one shared scale is enough.
+#
+# Window-level offset: subtract per-window mean on slow DC channels
+# before INT8, add it back after. Bins are spent on the residual
+# (the diagnostic variation), not the DC level. sigma_V is already a
+# deviation feature — no offset.
+
+protocol_id: agentpv-hybrid-v1
+locked_at: "2026-10-26"
+n_bits: 8
+symmetric: true
+
+bess:
+  feature_names: [V_term, I, SOC, T, R_est, sigma_V, N_cycle, SoH]
+  sensitive: [R_est, SOC, sigma_V, SoH]
+  standard: [V_term, I, T, N_cycle]
+  offset_channels: [SOC, R_est, SoH]
+
+pv:
+  feature_names: [V_dc, I_dc, P, T_module, T_amb, G, P_ac, eta]
+  sensitive: [eta, T_module, T_amb]
+  standard: [V_dc, I_dc, P, G, P_ac]
+  offset_channels: [eta]
+
+# Calibration of INPUT scales (the scientific knob).
+sensitive_calib: entropy          # KL / TensorRT-style clip
+standard_calib: minmax            # one shared MinMax for the wide group
+
+# Rest of the net (weights + hidden activations) matches static PTQ so
+# the ablation isolates the input-channel allocation.
+weight_quant: per_tensor_minmax
+activation_quant: per_tensor_minmax
+quant_logits: false               # keep classification head in FP32

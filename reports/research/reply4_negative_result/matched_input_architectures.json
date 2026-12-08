@@ -1,0 +1,732 @@
+[
+  {
+    "seed": 42,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.34333139196272566,
+    "acc_fp32_no_input_quant": 0.7941176470588235,
+    "acc_static_input": 0.31217239370995925,
+    "acc_hybrid_input": 0.7766453115899825,
+    "mean_logit_l2": 13.657548904418945,
+    "median_logit_l2": 13.119805335998535,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 1179,
+      "class_changed": 2255,
+      "class_unchanged_rate": 0.34333139196272566
+    },
+    "flips": {
+      "n": 2255,
+      "help": 1839,
+      "hurt": 244,
+      "both_wrong": 172,
+      "net_correct_delta": 1595
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.5898328690807799,
+      "among_code_diff_class_unchanged_rate": 0.5898328690807799,
+      "acc_static_input": 0.520891364902507,
+      "acc_hybrid_input": 0.564066852367688,
+      "flip_help": 303,
+      "flip_hurt": 241
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "CNN"
+  },
+  {
+    "seed": 42,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.19947582993593477,
+    "acc_fp32_no_input_quant": 0.9464181712288876,
+    "acc_static_input": 0.19947582993593477,
+    "acc_hybrid_input": 0.9470005824111823,
+    "mean_logit_l2": 17.888193130493164,
+    "median_logit_l2": 21.34108543395996,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 685,
+      "class_changed": 2749,
+      "class_unchanged_rate": 0.19947582993593477
+    },
+    "flips": {
+      "n": 2749,
+      "help": 2569,
+      "hurt": 2,
+      "both_wrong": 178,
+      "net_correct_delta": 2567
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.009749303621169917,
+      "among_code_diff_class_unchanged_rate": 0.009749303621169917,
+      "acc_static_input": 0.009052924791086351,
+      "acc_hybrid_input": 0.9651810584958217,
+      "flip_help": 1373,
+      "flip_hurt": 0
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "TinyTransformer"
+  },
+  {
+    "seed": 43,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.20180547466511356,
+    "acc_fp32_no_input_quant": 0.8278974956319162,
+    "acc_static_input": 0.1986022131624927,
+    "acc_hybrid_input": 0.8177052999417589,
+    "mean_logit_l2": 13.884860038757324,
+    "median_logit_l2": 14.640857696533203,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 693,
+      "class_changed": 2741,
+      "class_unchanged_rate": 0.20180547466511356
+    },
+    "flips": {
+      "n": 2741,
+      "help": 2127,
+      "hurt": 1,
+      "both_wrong": 613,
+      "net_correct_delta": 2126
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.010445682451253482,
+      "among_code_diff_class_unchanged_rate": 0.010445682451253482,
+      "acc_static_input": 0.004874651810584958,
+      "acc_hybrid_input": 0.6643454038997214,
+      "flip_help": 948,
+      "flip_hurt": 1
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "CNN"
+  },
+  {
+    "seed": 43,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.20297029702970298,
+    "acc_fp32_no_input_quant": 0.9458357600465929,
+    "acc_static_input": 0.20151426907396622,
+    "acc_hybrid_input": 0.9437973209085615,
+    "mean_logit_l2": 17.54939079284668,
+    "median_logit_l2": 19.729961395263672,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 697,
+      "class_changed": 2737,
+      "class_unchanged_rate": 0.20297029702970298
+    },
+    "flips": {
+      "n": 2737,
+      "help": 2550,
+      "hurt": 1,
+      "both_wrong": 186,
+      "net_correct_delta": 2549
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.006267409470752089,
+      "among_code_diff_class_unchanged_rate": 0.006267409470752089,
+      "acc_static_input": 0.003481894150417827,
+      "acc_hybrid_input": 0.9568245125348189,
+      "flip_help": 1369,
+      "flip_hurt": 0
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "TinyTransformer"
+  },
+  {
+    "seed": 44,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.19889341875364008,
+    "acc_fp32_no_input_quant": 0.8197437390797904,
+    "acc_static_input": 0.20267909143855561,
+    "acc_hybrid_input": 0.8112987769365172,
+    "mean_logit_l2": 15.736156463623047,
+    "median_logit_l2": 17.458580017089844,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 683,
+      "class_changed": 2751,
+      "class_unchanged_rate": 0.19889341875364008
+    },
+    "flips": {
+      "n": 2751,
+      "help": 2107,
+      "hurt": 17,
+      "both_wrong": 627,
+      "net_correct_delta": 2090
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.006963788300835654,
+      "among_code_diff_class_unchanged_rate": 0.006963788300835654,
+      "acc_static_input": 0.016713091922005572,
+      "acc_hybrid_input": 0.6991643454038997,
+      "flip_help": 996,
+      "flip_hurt": 16
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "CNN"
+  },
+  {
+    "seed": 44,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.20034944670937682,
+    "acc_fp32_no_input_quant": 0.9502038439138032,
+    "acc_static_input": 0.20093185789167153,
+    "acc_hybrid_input": 0.946709376820035,
+    "mean_logit_l2": 15.551568031311035,
+    "median_logit_l2": 17.117956161499023,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 688,
+      "class_changed": 2746,
+      "class_unchanged_rate": 0.20034944670937682
+    },
+    "flips": {
+      "n": 2746,
+      "help": 2565,
+      "hurt": 4,
+      "both_wrong": 177,
+      "net_correct_delta": 2561
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.0020891364902506965,
+      "among_code_diff_class_unchanged_rate": 0.0020891364902506965,
+      "acc_static_input": 0.003481894150417827,
+      "acc_hybrid_input": 0.9658774373259053,
+      "flip_help": 1384,
+      "flip_hurt": 2
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "TinyTransformer"
+  },
+  {
+    "seed": 45,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.2565521258008154,
+    "acc_fp32_no_input_quant": 0.8299359347699475,
+    "acc_static_input": 0.2987769365171811,
+    "acc_hybrid_input": 0.8214909726266745,
+    "mean_logit_l2": 13.289382934570312,
+    "median_logit_l2": 12.501524925231934,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 881,
+      "class_changed": 2553,
+      "class_unchanged_rate": 0.2565521258008154
+    },
+    "flips": {
+      "n": 2553,
+      "help": 2107,
+      "hurt": 312,
+      "both_wrong": 134,
+      "net_correct_delta": 1795
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.35863509749303624,
+      "among_code_diff_class_unchanged_rate": 0.35863509749303624,
+      "acc_static_input": 0.46935933147632314,
+      "acc_hybrid_input": 0.6678272980501393,
+      "flip_help": 594,
+      "flip_hurt": 309
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "CNN"
+  },
+  {
+    "seed": 45,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.1997670355270821,
+    "acc_fp32_no_input_quant": 0.9554455445544554,
+    "acc_static_input": 0.1997670355270821,
+    "acc_hybrid_input": 0.9548631333721608,
+    "mean_logit_l2": 16.42306900024414,
+    "median_logit_l2": 19.617015838623047,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 686,
+      "class_changed": 2748,
+      "class_unchanged_rate": 0.1997670355270821
+    },
+    "flips": {
+      "n": 2748,
+      "help": 2594,
+      "hurt": 1,
+      "both_wrong": 153,
+      "net_correct_delta": 2593
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.004178272980501393,
+      "among_code_diff_class_unchanged_rate": 0.004178272980501393,
+      "acc_static_input": 0.004178272980501393,
+      "acc_hybrid_input": 0.983983286908078,
+      "flip_help": 1407,
+      "flip_hurt": 0
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "TinyTransformer"
+  },
+  {
+    "seed": 46,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.20180547466511356,
+    "acc_fp32_no_input_quant": 0.8910891089108911,
+    "acc_static_input": 0.20238788584740827,
+    "acc_hybrid_input": 0.8838089691322073,
+    "mean_logit_l2": 17.737913131713867,
+    "median_logit_l2": 20.00902557373047,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 693,
+      "class_changed": 2741,
+      "class_unchanged_rate": 0.20180547466511356
+    },
+    "flips": {
+      "n": 2741,
+      "help": 2346,
+      "hurt": 6,
+      "both_wrong": 389,
+      "net_correct_delta": 2340
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.010445682451253482,
+      "among_code_diff_class_unchanged_rate": 0.010445682451253482,
+      "acc_static_input": 0.010445682451253482,
+      "acc_hybrid_input": 0.807799442896936,
+      "flip_help": 1148,
+      "flip_hurt": 3
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "CNN"
+  },
+  {
+    "seed": 46,
+    "n_test": 3434,
+    "feature_names": [
+      "V_term",
+      "I",
+      "SOC",
+      "T",
+      "R_est",
+      "sigma_V",
+      "N_cycle",
+      "SoH"
+    ],
+    "sensitive": [
+      "R_est",
+      "SOC",
+      "sigma_V",
+      "SoH"
+    ],
+    "unique_codes_static": {
+      "V_term": 3,
+      "I": 2,
+      "SOC": 1,
+      "T": 3,
+      "R_est": 43,
+      "sigma_V": 2,
+      "N_cycle": 1,
+      "SoH": 2
+    },
+    "unique_codes_hybrid": {
+      "V_term": 181,
+      "I": 176,
+      "SOC": 247,
+      "T": 210,
+      "R_est": 110,
+      "sigma_V": 155,
+      "N_cycle": 121,
+      "SoH": 255
+    },
+    "pred_agreement": 0.20151426907396622,
+    "acc_fp32_no_input_quant": 0.9525334886429819,
+    "acc_static_input": 0.20151426907396622,
+    "acc_hybrid_input": 0.9519510774606873,
+    "mean_logit_l2": 15.790875434875488,
+    "median_logit_l2": 18.857078552246094,
+    "sensitive_code_diff_rate": 1.0,
+    "among_code_diff": {
+      "n": 3434,
+      "class_unchanged": 692,
+      "class_changed": 2742,
+      "class_unchanged_rate": 0.20151426907396622
+    },
+    "flips": {
+      "n": 2742,
+      "help": 2580,
+      "hurt": 3,
+      "both_wrong": 159,
+      "net_correct_delta": 2577
+    },
+    "sensitive_codes_identical_windows": 0,
+    "normal_thermal_subset": {
+      "n": 1436,
+      "sensitive_code_diff_rate": 1.0,
+      "pred_agreement": 0.009749303621169917,
+      "among_code_diff_class_unchanged_rate": 0.009749303621169917,
+      "acc_static_input": 0.009052924791086351,
+      "acc_hybrid_input": 0.9735376044568245,
+      "flip_help": 1385,
+      "flip_hurt": 0
+    },
+    "macro_note": "FP32 weights/activations; only the input fake-quantizer differs (static shared MinMax vs grouped hybrid).",
+    "architecture": "TinyTransformer"
+  }
+]

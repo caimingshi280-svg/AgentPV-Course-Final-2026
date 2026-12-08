@@ -1,0 +1,181 @@
+{
+  "tolerance": 0.0001,
+  "matches_reference": true,
+  "comparisons": [
+    {
+      "seed": 42,
+      "variant": "fp32",
+      "reference": 0.7993375896104238,
+      "observed": 0.7993375896104238,
+      "delta": 0.0
+    },
+    {
+      "seed": 42,
+      "variant": "static",
+      "reference": 0.7950266106583468,
+      "observed": 0.7950266106583468,
+      "delta": 0.0
+    },
+    {
+      "seed": 42,
+      "variant": "entropy",
+      "reference": 0.7950266106583468,
+      "observed": 0.7950266106583468,
+      "delta": 0.0
+    },
+    {
+      "seed": 42,
+      "variant": "perchannel",
+      "reference": 0.7954460712271547,
+      "observed": 0.7954460712271547,
+      "delta": 0.0
+    },
+    {
+      "seed": 42,
+      "variant": "hybrid",
+      "reference": 0.7994759691438879,
+      "observed": 0.7994759691438879,
+      "delta": 0.0
+    },
+    {
+      "seed": 43,
+      "variant": "fp32",
+      "reference": 0.8318699083189205,
+      "observed": 0.8318699083189205,
+      "delta": 0.0
+    },
+    {
+      "seed": 43,
+      "variant": "static",
+      "reference": 0.8241230746748108,
+      "observed": 0.8241230746748108,
+      "delta": 0.0
+    },
+    {
+      "seed": 43,
+      "variant": "entropy",
+      "reference": 0.8241230746748108,
+      "observed": 0.8241230746748108,
+      "delta": 0.0
+    },
+    {
+      "seed": 43,
+      "variant": "perchannel",
+      "reference": 0.8219262305236613,
+      "observed": 0.8219262305236613,
+      "delta": 0.0
+    },
+    {
+      "seed": 43,
+      "variant": "hybrid",
+      "reference": 0.8324640841655295,
+      "observed": 0.8324640841655295,
+      "delta": 0.0
+    },
+    {
+      "seed": 44,
+      "variant": "fp32",
+      "reference": 0.8218835594504652,
+      "observed": 0.8218835594504652,
+      "delta": 0.0
+    },
+    {
+      "seed": 44,
+      "variant": "static",
+      "reference": 0.8182821158907378,
+      "observed": 0.8182821158907378,
+      "delta": 0.0
+    },
+    {
+      "seed": 44,
+      "variant": "entropy",
+      "reference": 0.8182821158907378,
+      "observed": 0.8182821158907378,
+      "delta": 0.0
+    },
+    {
+      "seed": 44,
+      "variant": "perchannel",
+      "reference": 0.8166492197304832,
+      "observed": 0.8166492197304832,
+      "delta": 0.0
+    },
+    {
+      "seed": 44,
+      "variant": "hybrid",
+      "reference": 0.8098358231154543,
+      "observed": 0.8098358231154543,
+      "delta": 0.0
+    },
+    {
+      "seed": 45,
+      "variant": "fp32",
+      "reference": 0.8329015218506155,
+      "observed": 0.8329015218506155,
+      "delta": 0.0
+    },
+    {
+      "seed": 45,
+      "variant": "static",
+      "reference": 0.8320714063516894,
+      "observed": 0.8320714063516894,
+      "delta": 0.0
+    },
+    {
+      "seed": 45,
+      "variant": "entropy",
+      "reference": 0.8320714063516894,
+      "observed": 0.8320714063516894,
+      "delta": 0.0
+    },
+    {
+      "seed": 45,
+      "variant": "perchannel",
+      "reference": 0.8324557250583521,
+      "observed": 0.8324557250583521,
+      "delta": 0.0
+    },
+    {
+      "seed": 45,
+      "variant": "hybrid",
+      "reference": 0.8318830903425601,
+      "observed": 0.8318830903425601,
+      "delta": 0.0
+    },
+    {
+      "seed": 46,
+      "variant": "fp32",
+      "reference": 0.8933548017313921,
+      "observed": 0.8933548017313921,
+      "delta": 0.0
+    },
+    {
+      "seed": 46,
+      "variant": "static",
+      "reference": 0.8835621074940547,
+      "observed": 0.8835621074940547,
+      "delta": 0.0
+    },
+    {
+      "seed": 46,
+      "variant": "entropy",
+      "reference": 0.8835621074940547,
+      "observed": 0.8835621074940547,
+      "delta": 0.0
+    },
+    {
+      "seed": 46,
+      "variant": "perchannel",
+      "reference": 0.8958442119951752,
+      "observed": 0.8958442119951752,
+      "delta": 0.0
+    },
+    {
+      "seed": 46,
+      "variant": "hybrid",
+      "reference": 0.8807316617771871,
+      "observed": 0.8807316617771871,
+      "delta": 0.0
+    }
+  ]
+}

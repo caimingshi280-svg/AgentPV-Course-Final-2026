@@ -1,0 +1,53 @@
+# NASA PCoE transfer protocol (LOCKED)
+# protocol_id: agentpv-nasa-transfer-v1
+# locked_at: 2026-10-28
+#
+# Omar: transfer / reduced-task is enough for A5. Do not retune
+# thresholds after seeing Macro-F1. This file is that lock.
+#
+# This is NOT the AgentPV 5-class rack taxonomy.
+# NASA is cell ageing (charge/discharge/EIS), not Thermal/imbalance.
+
+protocol_id: agentpv-nasa-transfer-v1
+locked_at: "2026-10-28"
+seed: 42
+citation: "Saha, B. and Goebel, K. (2007). Battery Data Set, NASA Prognostics Data Repository."
+
+# Classic 24 °C cells used by almost every NASA-battery paper (incl. R1).
+cells: [B0005, B0006, B0007, B0018]
+
+# One window = one discharge cycle, resampled onto a fixed grid.
+# This is NOT a 60-second SCADA slice; NASA discharges last ~hours.
+window_size: 60
+sample_from: discharge
+resample: time_normalized   # interp onto u = t / t_max in [0, 1]
+
+# Channel order is part of the lock (CNN in_channels = 5).
+# SoH and Re are repeated across the 60 steps (slow DC), matching
+# AgentPV's SoH / R_est role: narrow-dynamic, INT8-starved under MinMax.
+feature_names: [V, I, T, SoH, Re]
+sensitive: [SoH, Re]
+standard: [V, I, T]
+offset_channels: [SoH, Re]
+sensitive_calib: entropy
+standard_calib: minmax
+
+# Per-cell references (computed on the FIRST valid discharge / EIS,
+# never from the test split labels).
+#   SoH = capacity / C0
+#   Re_ratio = Re / Re0   (Re0 = first impedance Re for that cell)
+# Label priority if both flags fire: resistance_rise > capacity_fade.
+labels:
+  names: [normal_early, capacity_fade, resistance_rise]
+  soh_fade_threshold: 0.90    # SoH < 0.90 → capacity_fade candidate
+  re_rise_ratio: 1.20         # Re/Re0 > 1.20 → resistance_rise
+  skip_if_missing_re: true    # drop cycles with no EIS Re yet
+
+# Stratified 70/15/15 by label, seed 42. Cycles are i.i.d. windows;
+# cell identity may leak. Acceptable because A5 compares quantizers
+# on the SAME split (INT8 crush), not SOTA ageing prediction.
+split_ratio: [0.70, 0.15, 0.15]
+split_mode: stratified_by_label
+
+n_bits: 8
+quant_logits: false

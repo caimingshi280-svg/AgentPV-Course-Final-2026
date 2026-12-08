@@ -1,0 +1,30 @@
+{
+  "base_registry_digest": "docker.io/library/python@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34",
+  "build": "Freshly pulled Python base; docker compose build --no-cache; registry wheels; default compose profile",
+  "images": [
+    {
+      "id": "sha256:aa7bb3d368a64714047f812a9468311e9aea13b1a40a0469e15779dae515ed2c",
+      "service": "edge"
+    },
+    {
+      "id": "sha256:f3c3d297c2945663213374054fb080e4fef1640c3712e2b583196f211672082b",
+      "service": "agent"
+    },
+    {
+      "id": "sha256:1fe8012de8335884cdc4dd42558eaedd2a76020a5b07b66cd507dc9becdd0d29",
+      "service": "orchestrator"
+    },
+    {
+      "id": "sha256:dce191077454e7e864f2366375a79bf78d440c74c5394302180b29b93882bc6e",
+      "service": "dashboard"
+    }
+  ],
+  "dashboard_health": 200,
+  "dashboard_exceptions": 0,
+  "demo_events": 5,
+  "demo_alerts": 5,
+  "demo_recommendations": 3,
+  "orchestrator_events": 7,
+  "orchestrator_alerts": 7,
+  "orchestrator_errors": 0
+}

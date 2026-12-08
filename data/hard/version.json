@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "generated_at": "2026-12-08T01:17:49.999224Z",
+  "seed": 42,
+  "sample_rate_hz": 1.0,
+  "window_size": 60,
+  "pv_feature_names": [
+    "V_dc",
+    "I_dc",
+    "P",
+    "T_module",
+    "T_amb",
+    "G",
+    "P_ac",
+    "eta"
+  ],
+  "bess_feature_names": [
+    "V_term",
+    "I",
+    "SOC",
+    "T",
+    "R_est",
+    "sigma_V",
+    "N_cycle",
+    "SoH"
+  ],
+  "n_samples": 50500,
+  "splits": {
+    "train": 35353,
+    "val": 7515,
+    "test": 7632
+  },
+  "class_distribution": {
+    "String_disconnection": 3333,
+    "Partial_shading": 3333,
+    "Bypass_diode_fault": 3333,
+    "PV_Normal": 8002,
+    "Capacity_fade": 4375,
+    "Internal_resistance_increase": 4375,
+    "Degradation": 3333,
+    "Inverter_fault": 3333,
+    "Soiling": 3333,
+    "Thermal_anomaly": 4375,
+    "BESS_Normal": 5000,
+    "Cell_imbalance": 4375
+  },
+  "operating_condition_distribution": {
+    "high_irradiance": 25110,
+    "low_irradiance": 15359,
+    "high_temperature": 10031
+  },
+  "notes": "AgentPV dataset; pv_total=28000, bess_total=22500, seed=42; protocol=agentpv-hard-v1 sha256=00f5a68eec9c multi_fault_n=3378",
+  "hard_protocol": {
+    "protocol_id": "agentpv-hard-v1",
+    "locked_at": "2026-10-26",
+    "path": "configs/hard_protocol.yaml",
+    "sha256": "00f5a68eec9cab8d4ca6a72fe8c4ca548db909d31ef047596aa20fe7c1c8c802"
+  },
+  "multi_fault_n": 3378
+}

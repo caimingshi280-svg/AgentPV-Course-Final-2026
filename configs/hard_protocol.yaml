@@ -1,0 +1,72 @@
+# AgentPV Hard-split protocol (LOCKED)
+# protocol_id: agentpv-hard-v1
+# locked_at: 2026-10-26
+#
+# Omar (2026-09-23): lock noise, confusable pairs, and multi-fault mix
+# BEFORE generating data. Do not retune after seeing metrics.
+# This file is that lock. Edit only comments after lock; never the numbers.
+
+protocol_id: agentpv-hard-v1
+locked_at: "2026-10-26"
+seed: 42
+window_size: 60
+sample_rate_hz: 1.0
+
+n_pv: 28000
+n_bess: 22500
+n_pv_normal: 8000
+n_bess_normal: 5000
+split_ratio: [0.70, 0.15, 0.15]
+
+# Additive noise AFTER fault injection, BEFORE write.
+# Each channel: noise ~ N(0, sigma * std(channel in this window)).
+# Absolute sigma would wreck SOC (0–1) vs V_term (~3 V). Relative-to-std
+# is the locked meaning of these two numbers.
+# Chosen above the course robustness band where F1 still stayed >0.90
+# (σ≈0.10 PV / 0.20 BESS on *standardised* stress tests) so Hard is
+# intended to be readable-hard, not retuned to a target F1.
+noise:
+  mode: per_channel_window_std
+  gaussian_sigma_pv: 0.35
+  gaussian_sigma_bess: 0.45
+
+# Pairs whose physical signatures we deliberately overlap.
+confusable_pairs:
+  - [Capacity_fade, Internal_resistance_increase]
+  - [Soiling, Degradation]
+  - [Partial_shading, Bypass_diode_fault]
+
+# 15% of *non-normal* windows get the paired second fault applied
+# after the primary injector. Primary `label` remains the single-label
+# training target (A1). `secondary_label` is stored in meta for the
+# multi-fault subset table later.
+multi_fault:
+  fraction: 0.15
+  max_faults: 2
+  label_mode: multilabel
+  apply_to: non_normal
+
+# Injector ranges vs course Easy (Easy stays in simulation/fault_injector.py
+# defaults). Hard ranges are milder / overlapping so classes collide.
+injectors:
+  Partial_shading:
+    drop: [0.18, 0.42]          # Easy: [0.30, 0.70]
+  Soiling:
+    factor: [0.82, 0.94]        # Easy: [0.75, 0.95]
+  Bypass_diode_fault:
+    v_factor: [0.68, 0.85]      # Easy: [0.55, 0.75]
+    pac_factor: [0.68, 0.85]
+  String_disconnection: {}      # keep stepwise drop; noise provides hardness
+  Inverter_fault:
+    osc_amp: [0.08, 0.16]       # Easy: 0.20 fixed
+  Degradation:
+    factor: [0.80, 0.93]        # Easy: [0.75, 0.90]; overlaps Soiling
+    v_factor: [0.96, 0.995]
+  Capacity_fade:
+    fade: [0.08, 0.18]          # Easy: [0.15, 0.30]
+  Internal_resistance_increase:
+    r_factor: [1.12, 1.50]      # Easy: [1.30, 2.00]
+  Thermal_anomaly:
+    rate_per_step: [0.020, 0.050]  # Easy: [0.04, 0.10]
+  Cell_imbalance:
+    sigma_factor: [1.8, 3.5]    # Easy: [3.0, 8.0]
